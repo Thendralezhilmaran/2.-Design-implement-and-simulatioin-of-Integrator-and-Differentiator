@@ -1,4 +1,4 @@
-# 2.-Design-implement-and-simulatioin-of-Integrator-and-Differentiator
+
 **AIM:**
 To design , implement and simulate  an integrator and differentiator circuits
 
@@ -64,11 +64,27 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
 
+  <img width="450" height="242" alt="image" src="https://github.com/user-attachments/assets/d60dac1b-57e9-4a74-b16a-a1bdda547826" />
+
+
 
   **MODEL GRAPH:**
 
+<img width="428" height="262" alt="image" src="https://github.com/user-attachments/assets/b320950c-aeb3-4712-a12b-46769c0c972e" />
+
+<img width="456" height="313" alt="image" src="https://github.com/user-attachments/assets/6ead32ff-a639-41ef-81cd-a8174b38ee0d" />
+
+<img width="927" height="1279" alt="image" src="https://github.com/user-attachments/assets/36fc8336-6037-4763-8e28-0334f3f5ffe9" />
+
+
+
+
+
 
   **TABULATION:**
+
+  <img width="461" height="233" alt="image" src="https://github.com/user-attachments/assets/731bd5db-424d-4d05-951f-34ce9ef5a65d" />
+
  
 
 **MODEL CALCULATION:**
@@ -76,11 +92,26 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
 
+  <img width="447" height="397" alt="image" src="https://github.com/user-attachments/assets/4e81beb6-c55e-4957-96d6-1a221c0bd6e5" />
+
+
 
   **MODEL GRAPH:**
+  <img width="437" height="421" alt="image" src="https://github.com/user-attachments/assets/8d070bd6-0304-43a1-acc4-f1fad7bbbd82" />
+
+  <img width="570" height="743" alt="image" src="https://github.com/user-attachments/assets/e597a070-dd86-41b7-8956-aa74d76dc78a" />
+
+
+  <img width="911" height="1280" alt="image" src="https://github.com/user-attachments/assets/b8d3adc0-19a4-46ec-8ee5-815b3af3b3fd" />
+
+
+
+
 
 
   **TABULATION:**
+  <img width="441" height="267" alt="image" src="https://github.com/user-attachments/assets/16229e4b-9266-4081-abc8-86806267fdaa" />
+
 
  
 
@@ -95,6 +126,18 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
   **LT SPICE**
   **CIRCUIT and Waveform**
+
+  <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/459267a6-d34a-41d4-a313-ba9e4ebfc30e" />
+
+  <img width="789" height="1280" alt="image" src="https://github.com/user-attachments/assets/b0b91e30-d97f-4bba-8f7a-3a2f0b1fc946" />
+
+  <img width="941" height="1280" alt="image" src="https://github.com/user-attachments/assets/86e776c1-6357-4ee0-80e9-5cd980bb198c" />
+
+  <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/65d73929-b152-4e15-8704-1466054aa79d" />
+
+
+
+
   
 
 **RESULT:**
